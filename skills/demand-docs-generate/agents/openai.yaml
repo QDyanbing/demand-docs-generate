@@ -1,0 +1,4 @@
+interface:
+  display_name: "Demand Docs Generate"
+  short_description: "Write standalone Markdown requirements for each module"
+  default_prompt: "Use $demand-docs-generate to document the requirements for each requested feature module in a standalone Markdown file."
